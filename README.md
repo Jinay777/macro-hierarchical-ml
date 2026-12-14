@@ -1,9 +1,9 @@
 # Hierarchical ML for macro equity signals: free-data replication
 
 Replication of Macrosynergy's notebook *Hierarchical machine learning for global macro strategies* using only free
-data. The model predicts
-next-month equity index returns across countries from macro factor scores, compares 5 models (pooled, country-by-country and hierarchical ridge; hierarchical random forest;
-hierarchical LightGBM), and backtests a long-short strategy.
+data. The model predicts next-month equity index returns across countries from macro factor scores, compares 5
+models (pooled, country-by-country and hierarchical ridge; hierarchical random forest; hierarchical LightGBM), and
+backtests a long-short strategy.
 
 ## Status
 
