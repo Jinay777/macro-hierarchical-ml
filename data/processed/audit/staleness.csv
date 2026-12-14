@@ -1,0 +1,15 @@
+source,median_months_behind,max_months_behind,worst,n
+bis_eer,2.0,2,AU,18
+bis_pol,1.0,2,KR,16
+bis_cpi,2.0,3,AU,17
+bis_cbta,2.0,4,KR,17
+oecd_cli,1.0,7,IND,17
+oecd_bts,1.0,60,GBR,11
+oecd_monagg,2.0,3,CAN,17
+oecd_finmark,1.0,12,IDN,15
+oecd_prices,12.0,66,JPN,13
+imf_ctot,5.0,5,AUS,16
+imf_itg,4.0,4,AUS,17
+imf_mfs,11.5,19,THA,2
+imf_cpi,2.0,4,THA,3
+imf_bop_ca,6.0,6,AUS,17

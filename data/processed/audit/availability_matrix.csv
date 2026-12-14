@@ -1,0 +1,523 @@
+cid,factor,factor_label,constituent,concept,first_date,source,pit,note
+AUD,XSPEND_NEG,Domestic spending shortfall,IMPORTS_SA_P1M1ML12_3MMA,imports,1999-02-28,OECD STES revisions,True,OECD vintages M
+AUD,XSPEND_NEG,Domestic spending shortfall,NRSALES_SA_P1M1ML12_3MMA,nrsales,1999-02-28,OECD STES revisions,True,OECD vintages Q; derived: real retail volume + CPI inflation
+AUD,XSPEND_NEG,Domestic spending shortfall,RRSALES_SA_P1M1ML12_3MMA,rrsales,1999-02-28,OECD STES revisions,True,OECD vintages Q
+AUD,XSPEND_NEG,Domestic spending shortfall,RPCONS_SA_P1M1ML12_3MMA,rpcons,1999-02-28,OECD STES revisions,True,OECD vintages Q
+AUD,XINFL_NEG,Inflation shortfall ratio,CPIH_SA_P1M1ML12,cpih,1999-02-28,OECD STES revisions,True,OECD vintages Q
+AUD,XINFL_NEG,Inflation shortfall ratio,CPIC_SA_P1M1ML12,cpic,2025-06-30,OECD prices (latest),False,lag rule +2m; CPI ex food & energy
+AUD,XINFL_NEG,Inflation shortfall ratio,INFTEFF_NSA,inftarget,1990-01-31,hard-coded official targets,True,known ex ante; documented sources
+AUD,LIQ,Liquidity growth,INTLIQGDP_NSA_D1M1ML3,liq,1969-09-30,BIS CB total assets,False,lag rule +2m; proxy for intervention liquidity: d(CB assets)/GDP
+AUD,RIR_NEG,Real rate shortfall,RIR_NSA,rir,1976-05-31,BIS policy rate,True,policy rates are known on the day; minus inflation expectation proxy
+AUD,RIR_NEG,Real rate shortfall,RGDP_SA_P1Q1QL4_20QMM,gdp,1999-02-28,OECD STES revisions,True,OECD vintages Q
+AUD,RIR_NEG,Real rate shortfall,WFORCE_NSA_P1Y1YL1_5YMM,wforce,1991-09-30,World Bank labour force (annual),False,lag rule +9m
+AUD,XBAL,External balances,CABGDPRATIO_NSA_12MMA,ca,1999-02-28,OECD STES revisions,True,OECD vintages Q; / nominal GDP vintages
+AUD,XBAL,External balances,MTBGDPRATIO_NSA_12MMA,tb,1999-02-28,OECD STES revisions,True,"OECD vintages M; exports - imports, / nominal GDP"
+AUD,XBAL,External balances,BXBGDPRATIOE_NSA_12MMA,bxb,1989-07-31,IMF BOP (CA + net FDI inflows),False,lag rule +4m; / USD GDP
+AUD,XBAL_CHG,External balance changes,CABGDPRATIO_SA_3MMA_D1M1ML3,ca,1999-02-28,OECD STES revisions,True,OECD vintages Q; / nominal GDP vintages
+AUD,XBAL_CHG,External balance changes,MTBGDPRATIO_SA_3MMA_D1M1ML3,tb,1999-02-28,OECD STES revisions,True,"OECD vintages M; exports - imports, / nominal GDP"
+AUD,XLAB,Labor market slackening,EMPL_NSA_P1M1ML12_3MMA,empl,1999-02-28,OECD STES revisions,True,OECD vintages M
+AUD,XLAB,Labor market slackening,UNEMPLRATE_NSA_3MMA_D1M1ML12,unempl,1999-02-28,OECD STES revisions,True,OECD vintages M
+AUD,EFFX_NEG,Effective FX depreciation,REER_NSA_P1M1ML12,reer,1995-02-28,BIS broad EER,False,lag rule +1m; CPI-deflated; small revisions
+AUD,EFFX_NEG,Effective FX depreciation,NEEROADJ_NSA_P1M1ML12,neer,1995-02-28,BIS broad EER,True,nominal EER from market FX (daily BIS series exists)
+AUD,TOT,Terms-of-trade improvement,CTOT_NSA_P1M1ML12,ctot,1981-03-31,IMF CTOT,False,lag rule +2m; IMF publishes with ~4-5m lag; can be rebuilt from commodity prices
+AUD,XMONEY,Excess money growth,MNARROW_SJA_P1M1ML12,m1,1961-08-31,OECD monetary aggregates,False,lag rule +2m
+AUD,XMONEY,Excess money growth,MBROAD_SJA_P1M1ML12,mbroad,1999-02-28,OECD STES revisions,True,OECD vintages M
+AUD,BSURV_NEG,Business gloom,MBCSCORE_SA,mbc,1966-04-30,OECD BCI (CLI dataset),False,lag rule +2m; amplitude-adjusted manufacturing confidence
+AUD,BSURV_NEG,Business gloom,SBCSCORE_SA,sbc,,,,not available
+AUD,BSURV_NEG,Business gloom,CBCSCORE_SA,cbc,,,,not available
+AUD,BSURV_CHG,Business sentiment changes,MBCSCORE_SA_D3M3ML3,mbc,1966-04-30,OECD BCI (CLI dataset),False,lag rule +2m; amplitude-adjusted manufacturing confidence
+AUD,BSURV_CHG,Business sentiment changes,SBCSCORE_SA_D3M3ML3,sbc,,,,not available
+AUD,BSURV_CHG,Business sentiment changes,CBCSCORE_SA_D3M3ML3,cbc,,,,not available
+CAD,XSPEND_NEG,Domestic spending shortfall,IMPORTS_SA_P1M1ML12_3MMA,imports,1999-02-28,OECD STES revisions,True,OECD vintages M
+CAD,XSPEND_NEG,Domestic spending shortfall,NRSALES_SA_P1M1ML12_3MMA,nrsales,1999-02-28,OECD STES revisions,True,OECD vintages M; derived: real retail volume + CPI inflation
+CAD,XSPEND_NEG,Domestic spending shortfall,RRSALES_SA_P1M1ML12_3MMA,rrsales,1999-02-28,OECD STES revisions,True,OECD vintages M
+CAD,XSPEND_NEG,Domestic spending shortfall,RPCONS_SA_P1M1ML12_3MMA,rpcons,1999-02-28,OECD STES revisions,True,OECD vintages Q
+CAD,XINFL_NEG,Inflation shortfall ratio,CPIH_SA_P1M1ML12,cpih,1999-02-28,OECD STES revisions,True,OECD vintages M
+CAD,XINFL_NEG,Inflation shortfall ratio,CPIC_SA_P1M1ML12,cpic,1962-03-31,OECD prices (latest),False,lag rule +2m; CPI ex food & energy
+CAD,XINFL_NEG,Inflation shortfall ratio,INFTEFF_NSA,inftarget,1990-01-31,hard-coded official targets,True,known ex ante; documented sources
+CAD,LIQ,Liquidity growth,INTLIQGDP_NSA_D1M1ML3,liq,1935-05-31,BIS CB total assets,False,lag rule +2m; proxy for intervention liquidity: d(CB assets)/GDP
+CAD,RIR_NEG,Real rate shortfall,RIR_NSA,rir,1960-08-31,BIS policy rate,True,policy rates are known on the day; minus inflation expectation proxy
+CAD,RIR_NEG,Real rate shortfall,RGDP_SA_P1Q1QL4_20QMM,gdp,1999-02-28,OECD STES revisions,True,OECD vintages Q
+CAD,RIR_NEG,Real rate shortfall,WFORCE_NSA_P1Y1YL1_5YMM,wforce,1991-09-30,World Bank labour force (annual),False,lag rule +9m
+CAD,XBAL,External balances,CABGDPRATIO_NSA_12MMA,ca,1999-02-28,OECD STES revisions,True,OECD vintages Q; / nominal GDP vintages
+CAD,XBAL,External balances,MTBGDPRATIO_NSA_12MMA,tb,1999-02-28,OECD STES revisions,True,"OECD vintages M; exports - imports, / nominal GDP"
+CAD,XBAL,External balances,BXBGDPRATIOE_NSA_12MMA,bxb,1950-07-31,IMF BOP (CA + net FDI inflows),False,lag rule +4m; / USD GDP
+CAD,XBAL_CHG,External balance changes,CABGDPRATIO_SA_3MMA_D1M1ML3,ca,1999-02-28,OECD STES revisions,True,OECD vintages Q; / nominal GDP vintages
+CAD,XBAL_CHG,External balance changes,MTBGDPRATIO_SA_3MMA_D1M1ML3,tb,1999-02-28,OECD STES revisions,True,"OECD vintages M; exports - imports, / nominal GDP"
+CAD,XLAB,Labor market slackening,EMPL_NSA_P1M1ML12_3MMA,empl,1999-02-28,OECD STES revisions,True,OECD vintages M
+CAD,XLAB,Labor market slackening,UNEMPLRATE_NSA_3MMA_D1M1ML12,unempl,1999-02-28,OECD STES revisions,True,OECD vintages M
+CAD,EFFX_NEG,Effective FX depreciation,REER_NSA_P1M1ML12,reer,1995-02-28,BIS broad EER,False,lag rule +1m; CPI-deflated; small revisions
+CAD,EFFX_NEG,Effective FX depreciation,NEEROADJ_NSA_P1M1ML12,neer,1995-02-28,BIS broad EER,True,nominal EER from market FX (daily BIS series exists)
+CAD,TOT,Terms-of-trade improvement,CTOT_NSA_P1M1ML12,ctot,1981-03-31,IMF CTOT,False,lag rule +2m; IMF publishes with ~4-5m lag; can be rebuilt from commodity prices
+CAD,XMONEY,Excess money growth,MNARROW_SJA_P1M1ML12,m1,1956-03-31,OECD monetary aggregates,False,lag rule +2m
+CAD,XMONEY,Excess money growth,MBROAD_SJA_P1M1ML12,mbroad,1999-02-28,OECD STES revisions,True,OECD vintages M
+CAD,BSURV_NEG,Business gloom,MBCSCORE_SA,mbc,1998-09-30,OECD BCI (CLI dataset),False,lag rule +2m; amplitude-adjusted manufacturing confidence
+CAD,BSURV_NEG,Business gloom,SBCSCORE_SA,sbc,,,,not available
+CAD,BSURV_NEG,Business gloom,CBCSCORE_SA,cbc,,,,not available
+CAD,BSURV_CHG,Business sentiment changes,MBCSCORE_SA_D3M3ML3,mbc,1998-09-30,OECD BCI (CLI dataset),False,lag rule +2m; amplitude-adjusted manufacturing confidence
+CAD,BSURV_CHG,Business sentiment changes,SBCSCORE_SA_D3M3ML3,sbc,,,,not available
+CAD,BSURV_CHG,Business sentiment changes,CBCSCORE_SA_D3M3ML3,cbc,,,,not available
+CHF,XSPEND_NEG,Domestic spending shortfall,IMPORTS_SA_P1M1ML12_3MMA,imports,1999-02-28,OECD STES revisions,True,OECD vintages M
+CHF,XSPEND_NEG,Domestic spending shortfall,NRSALES_SA_P1M1ML12_3MMA,nrsales,1999-02-28,OECD STES revisions,True,OECD vintages M; derived: real retail volume + CPI inflation
+CHF,XSPEND_NEG,Domestic spending shortfall,RRSALES_SA_P1M1ML12_3MMA,rrsales,1999-02-28,OECD STES revisions,True,OECD vintages M
+CHF,XSPEND_NEG,Domestic spending shortfall,RPCONS_SA_P1M1ML12_3MMA,rpcons,1999-02-28,OECD STES revisions,True,OECD vintages Q
+CHF,XINFL_NEG,Inflation shortfall ratio,CPIH_SA_P1M1ML12,cpih,1999-02-28,OECD STES revisions,True,OECD vintages M
+CHF,XINFL_NEG,Inflation shortfall ratio,CPIC_SA_P1M1ML12,cpic,1956-03-31,OECD prices (latest),False,lag rule +2m; CPI ex food & energy
+CHF,XINFL_NEG,Inflation shortfall ratio,INFTEFF_NSA,inftarget,1990-01-31,hard-coded official targets,True,known ex ante; documented sources
+CHF,LIQ,Liquidity growth,INTLIQGDP_NSA_D1M1ML3,liq,1948-03-31,BIS CB total assets,False,lag rule +2m; proxy for intervention liquidity: d(CB assets)/GDP
+CHF,RIR_NEG,Real rate shortfall,RIR_NSA,rir,1946-02-28,BIS policy rate,True,policy rates are known on the day; minus inflation expectation proxy
+CHF,RIR_NEG,Real rate shortfall,RGDP_SA_P1Q1QL4_20QMM,gdp,1999-02-28,OECD STES revisions,True,OECD vintages Q
+CHF,RIR_NEG,Real rate shortfall,WFORCE_NSA_P1Y1YL1_5YMM,wforce,1991-09-30,World Bank labour force (annual),False,lag rule +9m
+CHF,XBAL,External balances,CABGDPRATIO_NSA_12MMA,ca,1999-02-28,OECD STES revisions,True,OECD vintages Q; / nominal GDP vintages
+CHF,XBAL,External balances,MTBGDPRATIO_NSA_12MMA,tb,1999-02-28,OECD STES revisions,True,"OECD vintages M; exports - imports, / nominal GDP"
+CHF,XBAL,External balances,BXBGDPRATIOE_NSA_12MMA,bxb,1999-07-31,IMF BOP (CA + net FDI inflows),False,lag rule +4m; / USD GDP
+CHF,XBAL_CHG,External balance changes,CABGDPRATIO_SA_3MMA_D1M1ML3,ca,1999-02-28,OECD STES revisions,True,OECD vintages Q; / nominal GDP vintages
+CHF,XBAL_CHG,External balance changes,MTBGDPRATIO_SA_3MMA_D1M1ML3,tb,1999-02-28,OECD STES revisions,True,"OECD vintages M; exports - imports, / nominal GDP"
+CHF,XLAB,Labor market slackening,EMPL_NSA_P1M1ML12_3MMA,empl,1999-02-28,OECD STES revisions,True,OECD vintages Q
+CHF,XLAB,Labor market slackening,UNEMPLRATE_NSA_3MMA_D1M1ML12,unempl,1999-02-28,OECD STES revisions,True,OECD vintages Q
+CHF,EFFX_NEG,Effective FX depreciation,REER_NSA_P1M1ML12,reer,1995-02-28,BIS broad EER,False,lag rule +1m; CPI-deflated; small revisions
+CHF,EFFX_NEG,Effective FX depreciation,NEEROADJ_NSA_P1M1ML12,neer,1995-02-28,BIS broad EER,True,nominal EER from market FX (daily BIS series exists)
+CHF,TOT,Terms-of-trade improvement,CTOT_NSA_P1M1ML12,ctot,1981-03-31,IMF CTOT,False,lag rule +2m; IMF publishes with ~4-5m lag; can be rebuilt from commodity prices
+CHF,XMONEY,Excess money growth,MNARROW_SJA_P1M1ML12,m1,1956-03-31,OECD monetary aggregates,False,lag rule +2m
+CHF,XMONEY,Excess money growth,MBROAD_SJA_P1M1ML12,mbroad,1999-02-28,OECD STES revisions,True,OECD vintages M; vintages frozen after 2018-12 -> splice latest data (pit=False after)
+CHF,BSURV_NEG,Business gloom,MBCSCORE_SA,mbc,1966-03-31,OECD BCI (CLI dataset),False,lag rule +2m; amplitude-adjusted manufacturing confidence
+CHF,BSURV_NEG,Business gloom,SBCSCORE_SA,sbc,,,,not available
+CHF,BSURV_NEG,Business gloom,CBCSCORE_SA,cbc,1994-12-31,OECD BTS,False,lag rule +2m; construction confidence
+CHF,BSURV_CHG,Business sentiment changes,MBCSCORE_SA_D3M3ML3,mbc,1966-03-31,OECD BCI (CLI dataset),False,lag rule +2m; amplitude-adjusted manufacturing confidence
+CHF,BSURV_CHG,Business sentiment changes,SBCSCORE_SA_D3M3ML3,sbc,,,,not available
+CHF,BSURV_CHG,Business sentiment changes,CBCSCORE_SA_D3M3ML3,cbc,1994-12-31,OECD BTS,False,lag rule +2m; construction confidence
+EUR,XSPEND_NEG,Domestic spending shortfall,IMPORTS_SA_P1M1ML12_3MMA,imports,1999-10-31,OECD STES revisions,True,OECD vintages M
+EUR,XSPEND_NEG,Domestic spending shortfall,NRSALES_SA_P1M1ML12_3MMA,nrsales,1999-10-31,OECD STES revisions,True,OECD vintages M; derived: real retail volume + CPI inflation
+EUR,XSPEND_NEG,Domestic spending shortfall,RRSALES_SA_P1M1ML12_3MMA,rrsales,1999-10-31,OECD STES revisions,True,OECD vintages M
+EUR,XSPEND_NEG,Domestic spending shortfall,RPCONS_SA_P1M1ML12_3MMA,rpcons,1999-12-31,OECD STES revisions,True,OECD vintages Q
+EUR,XINFL_NEG,Inflation shortfall ratio,CPIH_SA_P1M1ML12,cpih,1999-10-31,OECD STES revisions,True,OECD vintages M
+EUR,XINFL_NEG,Inflation shortfall ratio,CPIC_SA_P1M1ML12,cpic,1997-03-31,OECD prices (latest),False,lag rule +2m; CPI ex food & energy
+EUR,XINFL_NEG,Inflation shortfall ratio,INFTEFF_NSA,inftarget,1990-01-31,hard-coded official targets,True,known ex ante; documented sources
+EUR,LIQ,Liquidity growth,INTLIQGDP_NSA_D1M1ML3,liq,1999-02-28,BIS CB total assets,False,lag rule +2m; proxy for intervention liquidity: d(CB assets)/GDP
+EUR,RIR_NEG,Real rate shortfall,RIR_NSA,rir,1999-02-28,BIS policy rate,True,policy rates are known on the day; minus inflation expectation proxy
+EUR,RIR_NEG,Real rate shortfall,RGDP_SA_P1Q1QL4_20QMM,gdp,1999-11-30,OECD STES revisions,True,OECD vintages Q
+EUR,RIR_NEG,Real rate shortfall,WFORCE_NSA_P1Y1YL1_5YMM,wforce,1991-09-30,World Bank labour force (annual),False,lag rule +9m
+EUR,XBAL,External balances,CABGDPRATIO_NSA_12MMA,ca,1999-10-31,OECD STES revisions,True,OECD vintages Q; / nominal GDP vintages
+EUR,XBAL,External balances,MTBGDPRATIO_NSA_12MMA,tb,1999-10-31,OECD STES revisions,True,"OECD vintages M; exports - imports, / nominal GDP"
+EUR,XBAL,External balances,BXBGDPRATIOE_NSA_12MMA,bxb,1999-07-31,IMF BOP (CA + net FDI inflows),False,lag rule +4m; / USD GDP
+EUR,XBAL_CHG,External balance changes,CABGDPRATIO_SA_3MMA_D1M1ML3,ca,1999-10-31,OECD STES revisions,True,OECD vintages Q; / nominal GDP vintages
+EUR,XBAL_CHG,External balance changes,MTBGDPRATIO_SA_3MMA_D1M1ML3,tb,1999-10-31,OECD STES revisions,True,"OECD vintages M; exports - imports, / nominal GDP"
+EUR,XLAB,Labor market slackening,EMPL_NSA_P1M1ML12_3MMA,empl,2007-07-31,OECD STES revisions,True,OECD vintages Q
+EUR,XLAB,Labor market slackening,UNEMPLRATE_NSA_3MMA_D1M1ML12,unempl,1999-05-31,OECD STES revisions,True,OECD vintages M
+EUR,EFFX_NEG,Effective FX depreciation,REER_NSA_P1M1ML12,reer,1995-02-28,BIS broad EER,False,lag rule +1m; CPI-deflated; small revisions
+EUR,EFFX_NEG,Effective FX depreciation,NEEROADJ_NSA_P1M1ML12,neer,1995-02-28,BIS broad EER,True,nominal EER from market FX (daily BIS series exists)
+EUR,TOT,Terms-of-trade improvement,CTOT_NSA_P1M1ML12,ctot,,,,not available
+EUR,XMONEY,Excess money growth,MNARROW_SJA_P1M1ML12,m1,1971-03-31,OECD monetary aggregates,False,lag rule +2m
+EUR,XMONEY,Excess money growth,MBROAD_SJA_P1M1ML12,mbroad,1999-10-31,OECD STES revisions,True,OECD vintages M
+EUR,BSURV_NEG,Business gloom,MBCSCORE_SA,mbc,1985-03-31,OECD BCI (CLI dataset),False,lag rule +2m; amplitude-adjusted manufacturing confidence
+EUR,BSURV_NEG,Business gloom,SBCSCORE_SA,sbc,1995-06-30,OECD BTS,False,lag rule +2m; services confidence
+EUR,BSURV_NEG,Business gloom,CBCSCORE_SA,cbc,1985-03-31,OECD BTS,False,lag rule +2m; construction confidence
+EUR,BSURV_CHG,Business sentiment changes,MBCSCORE_SA_D3M3ML3,mbc,1985-03-31,OECD BCI (CLI dataset),False,lag rule +2m; amplitude-adjusted manufacturing confidence
+EUR,BSURV_CHG,Business sentiment changes,SBCSCORE_SA_D3M3ML3,sbc,1995-06-30,OECD BTS,False,lag rule +2m; services confidence
+EUR,BSURV_CHG,Business sentiment changes,CBCSCORE_SA_D3M3ML3,cbc,1985-03-31,OECD BTS,False,lag rule +2m; construction confidence
+GBP,XSPEND_NEG,Domestic spending shortfall,IMPORTS_SA_P1M1ML12_3MMA,imports,1999-02-28,OECD STES revisions,True,OECD vintages M
+GBP,XSPEND_NEG,Domestic spending shortfall,NRSALES_SA_P1M1ML12_3MMA,nrsales,1999-02-28,OECD STES revisions,True,OECD vintages M; derived: real retail volume + CPI inflation
+GBP,XSPEND_NEG,Domestic spending shortfall,RRSALES_SA_P1M1ML12_3MMA,rrsales,1999-02-28,OECD STES revisions,True,OECD vintages M
+GBP,XSPEND_NEG,Domestic spending shortfall,RPCONS_SA_P1M1ML12_3MMA,rpcons,1999-02-28,OECD STES revisions,True,OECD vintages Q
+GBP,XINFL_NEG,Inflation shortfall ratio,CPIH_SA_P1M1ML12,cpih,1999-02-28,OECD STES revisions,True,OECD vintages M
+GBP,XINFL_NEG,Inflation shortfall ratio,CPIC_SA_P1M1ML12,cpic,1971-03-31,OECD prices (latest),False,lag rule +2m; CPI ex food & energy
+GBP,XINFL_NEG,Inflation shortfall ratio,INFTEFF_NSA,inftarget,1990-01-31,hard-coded official targets,True,known ex ante; documented sources
+GBP,LIQ,Liquidity growth,INTLIQGDP_NSA_D1M1ML3,liq,1844-11-30,BIS CB total assets,False,lag rule +2m; proxy for intervention liquidity: d(CB assets)/GDP
+GBP,RIR_NEG,Real rate shortfall,RIR_NSA,rir,1946-02-28,BIS policy rate,True,policy rates are known on the day; minus inflation expectation proxy
+GBP,RIR_NEG,Real rate shortfall,RGDP_SA_P1Q1QL4_20QMM,gdp,1999-02-28,OECD STES revisions,True,OECD vintages Q
+GBP,RIR_NEG,Real rate shortfall,WFORCE_NSA_P1Y1YL1_5YMM,wforce,1991-09-30,World Bank labour force (annual),False,lag rule +9m
+GBP,XBAL,External balances,CABGDPRATIO_NSA_12MMA,ca,1999-02-28,OECD STES revisions,True,OECD vintages Q; / nominal GDP vintages
+GBP,XBAL,External balances,MTBGDPRATIO_NSA_12MMA,tb,1999-02-28,OECD STES revisions,True,"OECD vintages M; exports - imports, / nominal GDP"
+GBP,XBAL,External balances,BXBGDPRATIOE_NSA_12MMA,bxb,1970-07-31,IMF BOP (CA + net FDI inflows),False,lag rule +4m; / USD GDP
+GBP,XBAL_CHG,External balance changes,CABGDPRATIO_SA_3MMA_D1M1ML3,ca,1999-02-28,OECD STES revisions,True,OECD vintages Q; / nominal GDP vintages
+GBP,XBAL_CHG,External balance changes,MTBGDPRATIO_SA_3MMA_D1M1ML3,tb,1999-02-28,OECD STES revisions,True,"OECD vintages M; exports - imports, / nominal GDP"
+GBP,XLAB,Labor market slackening,EMPL_NSA_P1M1ML12_3MMA,empl,1999-02-28,OECD STES revisions,True,OECD vintages Q
+GBP,XLAB,Labor market slackening,UNEMPLRATE_NSA_3MMA_D1M1ML12,unempl,1999-02-28,OECD STES revisions,True,OECD vintages M
+GBP,EFFX_NEG,Effective FX depreciation,REER_NSA_P1M1ML12,reer,1995-02-28,BIS broad EER,False,lag rule +1m; CPI-deflated; small revisions
+GBP,EFFX_NEG,Effective FX depreciation,NEEROADJ_NSA_P1M1ML12,neer,1995-02-28,BIS broad EER,True,nominal EER from market FX (daily BIS series exists)
+GBP,TOT,Terms-of-trade improvement,CTOT_NSA_P1M1ML12,ctot,1981-03-31,IMF CTOT,False,lag rule +2m; IMF publishes with ~4-5m lag; can be rebuilt from commodity prices
+GBP,XMONEY,Excess money growth,MNARROW_SJA_P1M1ML12,m1,1987-11-30,OECD monetary aggregates,False,lag rule +2m
+GBP,XMONEY,Excess money growth,MBROAD_SJA_P1M1ML12,mbroad,1999-02-28,OECD STES revisions,True,OECD vintages M
+GBP,BSURV_NEG,Business gloom,MBCSCORE_SA,mbc,1977-05-31,OECD BCI (CLI dataset),False,lag rule +2m; amplitude-adjusted manufacturing confidence
+GBP,BSURV_NEG,Business gloom,SBCSCORE_SA,sbc,1997-03-31,OECD BTS,False,lag rule +2m; services confidence
+GBP,BSURV_NEG,Business gloom,CBCSCORE_SA,cbc,1985-03-31,OECD BTS,False,lag rule +2m; construction confidence
+GBP,BSURV_CHG,Business sentiment changes,MBCSCORE_SA_D3M3ML3,mbc,1977-05-31,OECD BCI (CLI dataset),False,lag rule +2m; amplitude-adjusted manufacturing confidence
+GBP,BSURV_CHG,Business sentiment changes,SBCSCORE_SA_D3M3ML3,sbc,1997-03-31,OECD BTS,False,lag rule +2m; services confidence
+GBP,BSURV_CHG,Business sentiment changes,CBCSCORE_SA_D3M3ML3,cbc,1985-03-31,OECD BTS,False,lag rule +2m; construction confidence
+JPY,XSPEND_NEG,Domestic spending shortfall,IMPORTS_SA_P1M1ML12_3MMA,imports,1999-02-28,OECD STES revisions,True,OECD vintages M
+JPY,XSPEND_NEG,Domestic spending shortfall,NRSALES_SA_P1M1ML12_3MMA,nrsales,1999-02-28,OECD STES revisions,True,OECD vintages M; derived: real retail volume + CPI inflation
+JPY,XSPEND_NEG,Domestic spending shortfall,RRSALES_SA_P1M1ML12_3MMA,rrsales,1999-02-28,OECD STES revisions,True,OECD vintages M
+JPY,XSPEND_NEG,Domestic spending shortfall,RPCONS_SA_P1M1ML12_3MMA,rpcons,1999-02-28,OECD STES revisions,True,OECD vintages Q
+JPY,XINFL_NEG,Inflation shortfall ratio,CPIH_SA_P1M1ML12,cpih,1999-02-28,OECD STES revisions,True,OECD vintages M; vintages frozen after 2021-06 -> splice latest data (pit=False after)
+JPY,XINFL_NEG,Inflation shortfall ratio,CPIC_SA_P1M1ML12,cpic,1956-03-31,OECD prices (latest),False,lag rule +2m; CPI ex food & energy
+JPY,XINFL_NEG,Inflation shortfall ratio,INFTEFF_NSA,inftarget,1990-01-31,hard-coded official targets,True,known ex ante; documented sources
+JPY,LIQ,Liquidity growth,INTLIQGDP_NSA_D1M1ML3,liq,1953-03-31,BIS CB total assets,False,lag rule +2m; proxy for intervention liquidity: d(CB assets)/GDP
+JPY,RIR_NEG,Real rate shortfall,RIR_NSA,rir,1946-02-28,BIS policy rate,True,policy rates are known on the day; minus inflation expectation proxy
+JPY,RIR_NEG,Real rate shortfall,RGDP_SA_P1Q1QL4_20QMM,gdp,1999-02-28,OECD STES revisions,True,OECD vintages Q
+JPY,RIR_NEG,Real rate shortfall,WFORCE_NSA_P1Y1YL1_5YMM,wforce,1991-09-30,World Bank labour force (annual),False,lag rule +9m
+JPY,XBAL,External balances,CABGDPRATIO_NSA_12MMA,ca,1999-02-28,OECD STES revisions,True,OECD vintages Q; / nominal GDP vintages
+JPY,XBAL,External balances,MTBGDPRATIO_NSA_12MMA,tb,1999-02-28,OECD STES revisions,True,"OECD vintages M; exports - imports, / nominal GDP"
+JPY,XBAL,External balances,BXBGDPRATIOE_NSA_12MMA,bxb,1996-07-31,IMF BOP (CA + net FDI inflows),False,lag rule +4m; / USD GDP
+JPY,XBAL_CHG,External balance changes,CABGDPRATIO_SA_3MMA_D1M1ML3,ca,1999-02-28,OECD STES revisions,True,OECD vintages Q; / nominal GDP vintages
+JPY,XBAL_CHG,External balance changes,MTBGDPRATIO_SA_3MMA_D1M1ML3,tb,1999-02-28,OECD STES revisions,True,"OECD vintages M; exports - imports, / nominal GDP"
+JPY,XLAB,Labor market slackening,EMPL_NSA_P1M1ML12_3MMA,empl,1999-02-28,OECD STES revisions,True,OECD vintages M
+JPY,XLAB,Labor market slackening,UNEMPLRATE_NSA_3MMA_D1M1ML12,unempl,1999-02-28,OECD STES revisions,True,OECD vintages M
+JPY,EFFX_NEG,Effective FX depreciation,REER_NSA_P1M1ML12,reer,1995-02-28,BIS broad EER,False,lag rule +1m; CPI-deflated; small revisions
+JPY,EFFX_NEG,Effective FX depreciation,NEEROADJ_NSA_P1M1ML12,neer,1995-02-28,BIS broad EER,True,nominal EER from market FX (daily BIS series exists)
+JPY,TOT,Terms-of-trade improvement,CTOT_NSA_P1M1ML12,ctot,1981-03-31,IMF CTOT,False,lag rule +2m; IMF publishes with ~4-5m lag; can be rebuilt from commodity prices
+JPY,XMONEY,Excess money growth,MNARROW_SJA_P1M1ML12,m1,1956-03-31,OECD monetary aggregates,False,lag rule +2m
+JPY,XMONEY,Excess money growth,MBROAD_SJA_P1M1ML12,mbroad,1999-02-28,OECD STES revisions,True,OECD vintages M
+JPY,BSURV_NEG,Business gloom,MBCSCORE_SA,mbc,1974-08-31,OECD BCI (CLI dataset),False,lag rule +2m; amplitude-adjusted manufacturing confidence
+JPY,BSURV_NEG,Business gloom,SBCSCORE_SA,sbc,,,,not available
+JPY,BSURV_NEG,Business gloom,CBCSCORE_SA,cbc,,,,not available
+JPY,BSURV_CHG,Business sentiment changes,MBCSCORE_SA_D3M3ML3,mbc,1974-08-31,OECD BCI (CLI dataset),False,lag rule +2m; amplitude-adjusted manufacturing confidence
+JPY,BSURV_CHG,Business sentiment changes,SBCSCORE_SA_D3M3ML3,sbc,,,,not available
+JPY,BSURV_CHG,Business sentiment changes,CBCSCORE_SA_D3M3ML3,cbc,,,,not available
+SEK,XSPEND_NEG,Domestic spending shortfall,IMPORTS_SA_P1M1ML12_3MMA,imports,1999-02-28,OECD STES revisions,True,OECD vintages M
+SEK,XSPEND_NEG,Domestic spending shortfall,NRSALES_SA_P1M1ML12_3MMA,nrsales,1999-02-28,OECD STES revisions,True,OECD vintages M; derived: real retail volume + CPI inflation
+SEK,XSPEND_NEG,Domestic spending shortfall,RRSALES_SA_P1M1ML12_3MMA,rrsales,1999-02-28,OECD STES revisions,True,OECD vintages M
+SEK,XSPEND_NEG,Domestic spending shortfall,RPCONS_SA_P1M1ML12_3MMA,rpcons,1999-02-28,OECD STES revisions,True,OECD vintages Q
+SEK,XINFL_NEG,Inflation shortfall ratio,CPIH_SA_P1M1ML12,cpih,1999-02-28,OECD STES revisions,True,OECD vintages M
+SEK,XINFL_NEG,Inflation shortfall ratio,CPIC_SA_P1M1ML12,cpic,1971-03-31,OECD prices (latest),False,lag rule +2m; CPI ex food & energy
+SEK,XINFL_NEG,Inflation shortfall ratio,INFTEFF_NSA,inftarget,1990-01-31,hard-coded official targets,True,known ex ante; documented sources
+SEK,LIQ,Liquidity growth,INTLIQGDP_NSA_D1M1ML3,liq,1999-11-30,BIS CB total assets,False,lag rule +2m; proxy for intervention liquidity: d(CB assets)/GDP
+SEK,RIR_NEG,Real rate shortfall,RIR_NSA,rir,1946-02-28,BIS policy rate,True,policy rates are known on the day; minus inflation expectation proxy
+SEK,RIR_NEG,Real rate shortfall,RGDP_SA_P1Q1QL4_20QMM,gdp,1999-02-28,OECD STES revisions,True,OECD vintages Q
+SEK,RIR_NEG,Real rate shortfall,WFORCE_NSA_P1Y1YL1_5YMM,wforce,1991-09-30,World Bank labour force (annual),False,lag rule +9m
+SEK,XBAL,External balances,CABGDPRATIO_NSA_12MMA,ca,1999-02-28,OECD STES revisions,True,OECD vintages Q; / nominal GDP vintages
+SEK,XBAL,External balances,MTBGDPRATIO_NSA_12MMA,tb,1999-02-28,OECD STES revisions,True,"OECD vintages M; exports - imports, / nominal GDP"
+SEK,XBAL,External balances,BXBGDPRATIOE_NSA_12MMA,bxb,1975-07-31,IMF BOP (CA + net FDI inflows),False,lag rule +4m; / USD GDP
+SEK,XBAL_CHG,External balance changes,CABGDPRATIO_SA_3MMA_D1M1ML3,ca,1999-02-28,OECD STES revisions,True,OECD vintages Q; / nominal GDP vintages
+SEK,XBAL_CHG,External balance changes,MTBGDPRATIO_SA_3MMA_D1M1ML3,tb,1999-02-28,OECD STES revisions,True,"OECD vintages M; exports - imports, / nominal GDP"
+SEK,XLAB,Labor market slackening,EMPL_NSA_P1M1ML12_3MMA,empl,1999-02-28,OECD STES revisions,True,OECD vintages M
+SEK,XLAB,Labor market slackening,UNEMPLRATE_NSA_3MMA_D1M1ML12,unempl,1999-02-28,OECD STES revisions,True,OECD vintages M
+SEK,EFFX_NEG,Effective FX depreciation,REER_NSA_P1M1ML12,reer,1995-02-28,BIS broad EER,False,lag rule +1m; CPI-deflated; small revisions
+SEK,EFFX_NEG,Effective FX depreciation,NEEROADJ_NSA_P1M1ML12,neer,1995-02-28,BIS broad EER,True,nominal EER from market FX (daily BIS series exists)
+SEK,TOT,Terms-of-trade improvement,CTOT_NSA_P1M1ML12,ctot,1981-03-31,IMF CTOT,False,lag rule +2m; IMF publishes with ~4-5m lag; can be rebuilt from commodity prices
+SEK,XMONEY,Excess money growth,MNARROW_SJA_P1M1ML12,m1,1999-03-31,OECD monetary aggregates,False,lag rule +2m
+SEK,XMONEY,Excess money growth,MBROAD_SJA_P1M1ML12,mbroad,1999-02-28,OECD STES revisions,True,OECD vintages M; vintages frozen after 2018-12 -> splice latest data (pit=False after)
+SEK,BSURV_NEG,Business gloom,MBCSCORE_SA,mbc,1996-03-31,OECD BCI (CLI dataset),False,lag rule +2m; amplitude-adjusted manufacturing confidence
+SEK,BSURV_NEG,Business gloom,SBCSCORE_SA,sbc,1996-06-30,OECD BTS,False,lag rule +2m; services confidence
+SEK,BSURV_NEG,Business gloom,CBCSCORE_SA,cbc,1990-03-31,OECD BTS,False,lag rule +2m; construction confidence
+SEK,BSURV_CHG,Business sentiment changes,MBCSCORE_SA_D3M3ML3,mbc,1996-03-31,OECD BCI (CLI dataset),False,lag rule +2m; amplitude-adjusted manufacturing confidence
+SEK,BSURV_CHG,Business sentiment changes,SBCSCORE_SA_D3M3ML3,sbc,1996-06-30,OECD BTS,False,lag rule +2m; services confidence
+SEK,BSURV_CHG,Business sentiment changes,CBCSCORE_SA_D3M3ML3,cbc,1990-03-31,OECD BTS,False,lag rule +2m; construction confidence
+USD,XSPEND_NEG,Domestic spending shortfall,IMPORTS_SA_P1M1ML12_3MMA,imports,1999-02-28,OECD STES revisions,True,OECD vintages M
+USD,XSPEND_NEG,Domestic spending shortfall,NRSALES_SA_P1M1ML12_3MMA,nrsales,1999-02-28,OECD STES revisions,True,OECD vintages M; derived: real retail volume + CPI inflation
+USD,XSPEND_NEG,Domestic spending shortfall,RRSALES_SA_P1M1ML12_3MMA,rrsales,1999-02-28,OECD STES revisions,True,OECD vintages M
+USD,XSPEND_NEG,Domestic spending shortfall,RPCONS_SA_P1M1ML12_3MMA,rpcons,1999-02-28,OECD STES revisions,True,OECD vintages Q
+USD,XINFL_NEG,Inflation shortfall ratio,CPIH_SA_P1M1ML12,cpih,1999-02-28,OECD STES revisions,True,OECD vintages M
+USD,XINFL_NEG,Inflation shortfall ratio,CPIC_SA_P1M1ML12,cpic,1958-03-31,OECD prices (latest),False,lag rule +2m; CPI ex food & energy
+USD,XINFL_NEG,Inflation shortfall ratio,INFTEFF_NSA,inftarget,1990-01-31,hard-coded official targets,True,known ex ante; documented sources
+USD,LIQ,Liquidity growth,INTLIQGDP_NSA_D1M1ML3,liq,1915-01-31,BIS CB total assets,False,lag rule +2m; proxy for intervention liquidity: d(CB assets)/GDP
+USD,RIR_NEG,Real rate shortfall,RIR_NSA,rir,1954-08-31,BIS policy rate,True,policy rates are known on the day; minus inflation expectation proxy
+USD,RIR_NEG,Real rate shortfall,RGDP_SA_P1Q1QL4_20QMM,gdp,1999-02-28,OECD STES revisions,True,OECD vintages Q
+USD,RIR_NEG,Real rate shortfall,WFORCE_NSA_P1Y1YL1_5YMM,wforce,1991-09-30,World Bank labour force (annual),False,lag rule +9m
+USD,XBAL,External balances,CABGDPRATIO_NSA_12MMA,ca,1999-02-28,OECD STES revisions,True,OECD vintages Q; / nominal GDP vintages
+USD,XBAL,External balances,MTBGDPRATIO_NSA_12MMA,tb,1999-02-28,OECD STES revisions,True,"OECD vintages M; exports - imports, / nominal GDP"
+USD,XBAL,External balances,BXBGDPRATIOE_NSA_12MMA,bxb,1973-07-31,IMF BOP (CA + net FDI inflows),False,lag rule +4m; / USD GDP
+USD,XBAL_CHG,External balance changes,CABGDPRATIO_SA_3MMA_D1M1ML3,ca,1999-02-28,OECD STES revisions,True,OECD vintages Q; / nominal GDP vintages
+USD,XBAL_CHG,External balance changes,MTBGDPRATIO_SA_3MMA_D1M1ML3,tb,1999-02-28,OECD STES revisions,True,"OECD vintages M; exports - imports, / nominal GDP"
+USD,XLAB,Labor market slackening,EMPL_NSA_P1M1ML12_3MMA,empl,1999-02-28,OECD STES revisions,True,OECD vintages M
+USD,XLAB,Labor market slackening,UNEMPLRATE_NSA_3MMA_D1M1ML12,unempl,1999-02-28,OECD STES revisions,True,OECD vintages M
+USD,EFFX_NEG,Effective FX depreciation,REER_NSA_P1M1ML12,reer,1995-02-28,BIS broad EER,False,lag rule +1m; CPI-deflated; small revisions
+USD,EFFX_NEG,Effective FX depreciation,NEEROADJ_NSA_P1M1ML12,neer,1995-02-28,BIS broad EER,True,nominal EER from market FX (daily BIS series exists)
+USD,TOT,Terms-of-trade improvement,CTOT_NSA_P1M1ML12,ctot,1981-03-31,IMF CTOT,False,lag rule +2m; IMF publishes with ~4-5m lag; can be rebuilt from commodity prices
+USD,XMONEY,Excess money growth,MNARROW_SJA_P1M1ML12,m1,1960-03-31,OECD monetary aggregates,False,lag rule +2m
+USD,XMONEY,Excess money growth,MBROAD_SJA_P1M1ML12,mbroad,1999-02-28,OECD STES revisions,True,OECD vintages M
+USD,BSURV_NEG,Business gloom,MBCSCORE_SA,mbc,1950-03-31,OECD BCI (CLI dataset),False,lag rule +2m; amplitude-adjusted manufacturing confidence
+USD,BSURV_NEG,Business gloom,SBCSCORE_SA,sbc,,,,not available
+USD,BSURV_NEG,Business gloom,CBCSCORE_SA,cbc,,,,not available
+USD,BSURV_CHG,Business sentiment changes,MBCSCORE_SA_D3M3ML3,mbc,1950-03-31,OECD BCI (CLI dataset),False,lag rule +2m; amplitude-adjusted manufacturing confidence
+USD,BSURV_CHG,Business sentiment changes,SBCSCORE_SA_D3M3ML3,sbc,,,,not available
+USD,BSURV_CHG,Business sentiment changes,CBCSCORE_SA_D3M3ML3,cbc,,,,not available
+KRW,XSPEND_NEG,Domestic spending shortfall,IMPORTS_SA_P1M1ML12_3MMA,imports,1999-02-28,OECD STES revisions,True,OECD vintages M
+KRW,XSPEND_NEG,Domestic spending shortfall,NRSALES_SA_P1M1ML12_3MMA,nrsales,1999-02-28,OECD STES revisions,True,OECD vintages M; derived: real retail volume + CPI inflation
+KRW,XSPEND_NEG,Domestic spending shortfall,RRSALES_SA_P1M1ML12_3MMA,rrsales,1999-02-28,OECD STES revisions,True,OECD vintages M
+KRW,XSPEND_NEG,Domestic spending shortfall,RPCONS_SA_P1M1ML12_3MMA,rpcons,2000-11-30,OECD STES revisions,True,OECD vintages Q
+KRW,XINFL_NEG,Inflation shortfall ratio,CPIH_SA_P1M1ML12,cpih,1999-02-28,OECD STES revisions,True,OECD vintages M
+KRW,XINFL_NEG,Inflation shortfall ratio,CPIC_SA_P1M1ML12,cpic,1991-03-31,OECD prices (latest),False,lag rule +2m; CPI ex food & energy
+KRW,XINFL_NEG,Inflation shortfall ratio,INFTEFF_NSA,inftarget,1990-01-31,hard-coded official targets,True,known ex ante; documented sources
+KRW,LIQ,Liquidity growth,INTLIQGDP_NSA_D1M1ML3,liq,1970-03-31,BIS CB total assets,False,lag rule +2m; proxy for intervention liquidity: d(CB assets)/GDP
+KRW,RIR_NEG,Real rate shortfall,RIR_NSA,rir,1999-06-30,BIS policy rate,True,policy rates are known on the day; minus inflation expectation proxy
+KRW,RIR_NEG,Real rate shortfall,RGDP_SA_P1Q1QL4_20QMM,gdp,1999-02-28,OECD STES revisions,True,OECD vintages Q
+KRW,RIR_NEG,Real rate shortfall,WFORCE_NSA_P1Y1YL1_5YMM,wforce,1991-09-30,World Bank labour force (annual),False,lag rule +9m
+KRW,XBAL,External balances,CABGDPRATIO_NSA_12MMA,ca,1999-02-28,OECD STES revisions,True,OECD vintages Q; / nominal GDP vintages
+KRW,XBAL,External balances,MTBGDPRATIO_NSA_12MMA,tb,1999-02-28,OECD STES revisions,True,"OECD vintages M; exports - imports, / nominal GDP"
+KRW,XBAL,External balances,BXBGDPRATIOE_NSA_12MMA,bxb,1976-07-31,IMF BOP (CA + net FDI inflows),False,lag rule +4m; / USD GDP
+KRW,XBAL_CHG,External balance changes,CABGDPRATIO_SA_3MMA_D1M1ML3,ca,1999-02-28,OECD STES revisions,True,OECD vintages Q; / nominal GDP vintages
+KRW,XBAL_CHG,External balance changes,MTBGDPRATIO_SA_3MMA_D1M1ML3,tb,1999-02-28,OECD STES revisions,True,"OECD vintages M; exports - imports, / nominal GDP"
+KRW,XLAB,Labor market slackening,EMPL_NSA_P1M1ML12_3MMA,empl,1999-02-28,OECD STES revisions,True,OECD vintages M
+KRW,XLAB,Labor market slackening,UNEMPLRATE_NSA_3MMA_D1M1ML12,unempl,2001-04-30,OECD STES revisions,True,OECD vintages M
+KRW,EFFX_NEG,Effective FX depreciation,REER_NSA_P1M1ML12,reer,1995-02-28,BIS broad EER,False,lag rule +1m; CPI-deflated; small revisions
+KRW,EFFX_NEG,Effective FX depreciation,NEEROADJ_NSA_P1M1ML12,neer,1995-02-28,BIS broad EER,True,nominal EER from market FX (daily BIS series exists)
+KRW,TOT,Terms-of-trade improvement,CTOT_NSA_P1M1ML12,ctot,1981-03-31,IMF CTOT,False,lag rule +2m; IMF publishes with ~4-5m lag; can be rebuilt from commodity prices
+KRW,XMONEY,Excess money growth,MNARROW_SJA_P1M1ML12,m1,1961-03-31,OECD monetary aggregates,False,lag rule +2m
+KRW,XMONEY,Excess money growth,MBROAD_SJA_P1M1ML12,mbroad,1999-02-28,OECD STES revisions,True,OECD vintages M
+KRW,BSURV_NEG,Business gloom,MBCSCORE_SA,mbc,1991-09-30,OECD BCI (CLI dataset),False,lag rule +2m; amplitude-adjusted manufacturing confidence
+KRW,BSURV_NEG,Business gloom,SBCSCORE_SA,sbc,,,,not available
+KRW,BSURV_NEG,Business gloom,CBCSCORE_SA,cbc,,,,not available
+KRW,BSURV_CHG,Business sentiment changes,MBCSCORE_SA_D3M3ML3,mbc,1991-09-30,OECD BCI (CLI dataset),False,lag rule +2m; amplitude-adjusted manufacturing confidence
+KRW,BSURV_CHG,Business sentiment changes,SBCSCORE_SA_D3M3ML3,sbc,,,,not available
+KRW,BSURV_CHG,Business sentiment changes,CBCSCORE_SA_D3M3ML3,cbc,,,,not available
+MYR,XSPEND_NEG,Domestic spending shortfall,IMPORTS_SA_P1M1ML12_3MMA,imports,2007-03-31,IMF ITG,False,lag rule +2m; USD values
+MYR,XSPEND_NEG,Domestic spending shortfall,NRSALES_SA_P1M1ML12_3MMA,nrsales,,,,not available
+MYR,XSPEND_NEG,Domestic spending shortfall,RRSALES_SA_P1M1ML12_3MMA,rrsales,,,,not available
+MYR,XSPEND_NEG,Domestic spending shortfall,RPCONS_SA_P1M1ML12_3MMA,rpcons,,,,not available
+MYR,XINFL_NEG,Inflation shortfall ratio,CPIH_SA_P1M1ML12,cpih,1958-03-31,IMF CPI,False,lag rule +2m
+MYR,XINFL_NEG,Inflation shortfall ratio,CPIC_SA_P1M1ML12,cpic,,,,not available
+MYR,XINFL_NEG,Inflation shortfall ratio,INFTEFF_NSA,inftarget,1990-01-31,hard-coded official targets,True,known ex ante; documented sources
+MYR,LIQ,Liquidity growth,INTLIQGDP_NSA_D1M1ML3,liq,1998-03-31,BIS CB total assets,False,lag rule +2m; proxy for intervention liquidity: d(CB assets)/GDP
+MYR,RIR_NEG,Real rate shortfall,RIR_NSA,rir,1995-12-31,BIS policy rate,True,policy rates are known on the day; minus inflation expectation proxy
+MYR,RIR_NEG,Real rate shortfall,RGDP_SA_P1Q1QL4_20QMM,gdp,1991-09-30,World Bank annual GDP growth,False,lag rule +9m (annual)
+MYR,RIR_NEG,Real rate shortfall,WFORCE_NSA_P1Y1YL1_5YMM,wforce,1991-09-30,World Bank labour force (annual),False,lag rule +9m
+MYR,XBAL,External balances,CABGDPRATIO_NSA_12MMA,ca,1999-07-31,IMF BOP,False,lag rule +4m; USD; / World Bank USD GDP
+MYR,XBAL,External balances,MTBGDPRATIO_NSA_12MMA,tb,2006-03-31,IMF ITG,False,lag rule +2m; USD trade balance / WB USD GDP
+MYR,XBAL,External balances,BXBGDPRATIOE_NSA_12MMA,bxb,1999-07-31,IMF BOP (CA + net FDI inflows),False,lag rule +4m; / USD GDP
+MYR,XBAL_CHG,External balance changes,CABGDPRATIO_SA_3MMA_D1M1ML3,ca,1999-07-31,IMF BOP,False,lag rule +4m; USD; / World Bank USD GDP
+MYR,XBAL_CHG,External balance changes,MTBGDPRATIO_SA_3MMA_D1M1ML3,tb,2006-03-31,IMF ITG,False,lag rule +2m; USD trade balance / WB USD GDP
+MYR,XLAB,Labor market slackening,EMPL_NSA_P1M1ML12_3MMA,empl,,,,not available
+MYR,XLAB,Labor market slackening,UNEMPLRATE_NSA_3MMA_D1M1ML12,unempl,,,,not available
+MYR,EFFX_NEG,Effective FX depreciation,REER_NSA_P1M1ML12,reer,1995-02-28,BIS broad EER,False,lag rule +1m; CPI-deflated; small revisions
+MYR,EFFX_NEG,Effective FX depreciation,NEEROADJ_NSA_P1M1ML12,neer,1995-02-28,BIS broad EER,True,nominal EER from market FX (daily BIS series exists)
+MYR,TOT,Terms-of-trade improvement,CTOT_NSA_P1M1ML12,ctot,1981-03-31,IMF CTOT,False,lag rule +2m; IMF publishes with ~4-5m lag; can be rebuilt from commodity prices
+MYR,XMONEY,Excess money growth,MNARROW_SJA_P1M1ML12,m1,2014-03-31,IMF MFS,False,lag rule +2m
+MYR,XMONEY,Excess money growth,MBROAD_SJA_P1M1ML12,mbroad,2003-02-28,IMF MFS,False,lag rule +2m
+MYR,BSURV_NEG,Business gloom,MBCSCORE_SA,mbc,,,,not available
+MYR,BSURV_NEG,Business gloom,SBCSCORE_SA,sbc,,,,not available
+MYR,BSURV_NEG,Business gloom,CBCSCORE_SA,cbc,,,,not available
+MYR,BSURV_CHG,Business sentiment changes,MBCSCORE_SA_D3M3ML3,mbc,,,,not available
+MYR,BSURV_CHG,Business sentiment changes,SBCSCORE_SA_D3M3ML3,sbc,,,,not available
+MYR,BSURV_CHG,Business sentiment changes,CBCSCORE_SA_D3M3ML3,cbc,,,,not available
+SGD,XSPEND_NEG,Domestic spending shortfall,IMPORTS_SA_P1M1ML12_3MMA,imports,1958-03-31,IMF ITG,False,lag rule +2m; USD values
+SGD,XSPEND_NEG,Domestic spending shortfall,NRSALES_SA_P1M1ML12_3MMA,nrsales,,,,not available
+SGD,XSPEND_NEG,Domestic spending shortfall,RRSALES_SA_P1M1ML12_3MMA,rrsales,,,,not available
+SGD,XSPEND_NEG,Domestic spending shortfall,RPCONS_SA_P1M1ML12_3MMA,rpcons,,,,not available
+SGD,XINFL_NEG,Inflation shortfall ratio,CPIH_SA_P1M1ML12,cpih,1962-03-31,IMF CPI,False,lag rule +2m
+SGD,XINFL_NEG,Inflation shortfall ratio,CPIC_SA_P1M1ML12,cpic,,,,not available
+SGD,XINFL_NEG,Inflation shortfall ratio,INFTEFF_NSA,inftarget,1990-01-31,hard-coded official targets,True,known ex ante; documented sources
+SGD,LIQ,Liquidity growth,INTLIQGDP_NSA_D1M1ML3,liq,1991-03-31,BIS CB total assets,False,lag rule +2m; proxy for intervention liquidity: d(CB assets)/GDP
+SGD,RIR_NEG,Real rate shortfall,RIR_NSA,rir,,,,not available
+SGD,RIR_NEG,Real rate shortfall,RGDP_SA_P1Q1QL4_20QMM,gdp,1991-09-30,World Bank annual GDP growth,False,lag rule +9m (annual)
+SGD,RIR_NEG,Real rate shortfall,WFORCE_NSA_P1Y1YL1_5YMM,wforce,1991-09-30,World Bank labour force (annual),False,lag rule +9m
+SGD,XBAL,External balances,CABGDPRATIO_NSA_12MMA,ca,1995-07-31,IMF BOP,False,lag rule +4m; USD; / World Bank USD GDP
+SGD,XBAL,External balances,MTBGDPRATIO_NSA_12MMA,tb,1957-03-31,IMF ITG,False,lag rule +2m; USD trade balance / WB USD GDP
+SGD,XBAL,External balances,BXBGDPRATIOE_NSA_12MMA,bxb,1995-07-31,IMF BOP (CA + net FDI inflows),False,lag rule +4m; / USD GDP
+SGD,XBAL_CHG,External balance changes,CABGDPRATIO_SA_3MMA_D1M1ML3,ca,1995-07-31,IMF BOP,False,lag rule +4m; USD; / World Bank USD GDP
+SGD,XBAL_CHG,External balance changes,MTBGDPRATIO_SA_3MMA_D1M1ML3,tb,1957-03-31,IMF ITG,False,lag rule +2m; USD trade balance / WB USD GDP
+SGD,XLAB,Labor market slackening,EMPL_NSA_P1M1ML12_3MMA,empl,,,,not available
+SGD,XLAB,Labor market slackening,UNEMPLRATE_NSA_3MMA_D1M1ML12,unempl,,,,not available
+SGD,EFFX_NEG,Effective FX depreciation,REER_NSA_P1M1ML12,reer,1995-02-28,BIS broad EER,False,lag rule +1m; CPI-deflated; small revisions
+SGD,EFFX_NEG,Effective FX depreciation,NEEROADJ_NSA_P1M1ML12,neer,1995-02-28,BIS broad EER,True,nominal EER from market FX (daily BIS series exists)
+SGD,TOT,Terms-of-trade improvement,CTOT_NSA_P1M1ML12,ctot,1981-03-31,IMF CTOT,False,lag rule +2m; IMF publishes with ~4-5m lag; can be rebuilt from commodity prices
+SGD,XMONEY,Excess money growth,MNARROW_SJA_P1M1ML12,m1,,,,not available
+SGD,XMONEY,Excess money growth,MBROAD_SJA_P1M1ML12,mbroad,,,,not available
+SGD,BSURV_NEG,Business gloom,MBCSCORE_SA,mbc,,,,not available
+SGD,BSURV_NEG,Business gloom,SBCSCORE_SA,sbc,,,,not available
+SGD,BSURV_NEG,Business gloom,CBCSCORE_SA,cbc,,,,not available
+SGD,BSURV_CHG,Business sentiment changes,MBCSCORE_SA_D3M3ML3,mbc,,,,not available
+SGD,BSURV_CHG,Business sentiment changes,SBCSCORE_SA_D3M3ML3,sbc,,,,not available
+SGD,BSURV_CHG,Business sentiment changes,CBCSCORE_SA_D3M3ML3,cbc,,,,not available
+THB,XSPEND_NEG,Domestic spending shortfall,IMPORTS_SA_P1M1ML12_3MMA,imports,2007-03-31,IMF ITG,False,lag rule +2m; USD values
+THB,XSPEND_NEG,Domestic spending shortfall,NRSALES_SA_P1M1ML12_3MMA,nrsales,,,,not available
+THB,XSPEND_NEG,Domestic spending shortfall,RRSALES_SA_P1M1ML12_3MMA,rrsales,,,,not available
+THB,XSPEND_NEG,Domestic spending shortfall,RPCONS_SA_P1M1ML12_3MMA,rpcons,,,,not available
+THB,XINFL_NEG,Inflation shortfall ratio,CPIH_SA_P1M1ML12,cpih,1966-03-31,IMF CPI,False,lag rule +2m
+THB,XINFL_NEG,Inflation shortfall ratio,CPIC_SA_P1M1ML12,cpic,,,,not available
+THB,XINFL_NEG,Inflation shortfall ratio,INFTEFF_NSA,inftarget,1990-01-31,hard-coded official targets,True,known ex ante; documented sources
+THB,LIQ,Liquidity growth,INTLIQGDP_NSA_D1M1ML3,liq,1976-02-29,BIS CB total assets,False,lag rule +2m; proxy for intervention liquidity: d(CB assets)/GDP
+THB,RIR_NEG,Real rate shortfall,RIR_NSA,rir,2000-06-30,BIS policy rate,True,policy rates are known on the day; minus inflation expectation proxy
+THB,RIR_NEG,Real rate shortfall,RGDP_SA_P1Q1QL4_20QMM,gdp,1991-09-30,World Bank annual GDP growth,False,lag rule +9m (annual)
+THB,RIR_NEG,Real rate shortfall,WFORCE_NSA_P1Y1YL1_5YMM,wforce,1991-09-30,World Bank labour force (annual),False,lag rule +9m
+THB,XBAL,External balances,CABGDPRATIO_NSA_12MMA,ca,1976-07-31,IMF BOP,False,lag rule +4m; USD; / World Bank USD GDP
+THB,XBAL,External balances,MTBGDPRATIO_NSA_12MMA,tb,2006-03-31,IMF ITG,False,lag rule +2m; USD trade balance / WB USD GDP
+THB,XBAL,External balances,BXBGDPRATIOE_NSA_12MMA,bxb,1976-07-31,IMF BOP (CA + net FDI inflows),False,lag rule +4m; / USD GDP
+THB,XBAL_CHG,External balance changes,CABGDPRATIO_SA_3MMA_D1M1ML3,ca,1976-07-31,IMF BOP,False,lag rule +4m; USD; / World Bank USD GDP
+THB,XBAL_CHG,External balance changes,MTBGDPRATIO_SA_3MMA_D1M1ML3,tb,2006-03-31,IMF ITG,False,lag rule +2m; USD trade balance / WB USD GDP
+THB,XLAB,Labor market slackening,EMPL_NSA_P1M1ML12_3MMA,empl,,,,not available
+THB,XLAB,Labor market slackening,UNEMPLRATE_NSA_3MMA_D1M1ML12,unempl,,,,not available
+THB,EFFX_NEG,Effective FX depreciation,REER_NSA_P1M1ML12,reer,1995-02-28,BIS broad EER,False,lag rule +1m; CPI-deflated; small revisions
+THB,EFFX_NEG,Effective FX depreciation,NEEROADJ_NSA_P1M1ML12,neer,1995-02-28,BIS broad EER,True,nominal EER from market FX (daily BIS series exists)
+THB,TOT,Terms-of-trade improvement,CTOT_NSA_P1M1ML12,ctot,1981-03-31,IMF CTOT,False,lag rule +2m; IMF publishes with ~4-5m lag; can be rebuilt from commodity prices
+THB,XMONEY,Excess money growth,MNARROW_SJA_P1M1ML12,m1,2003-02-28,IMF MFS,False,lag rule +2m
+THB,XMONEY,Excess money growth,MBROAD_SJA_P1M1ML12,mbroad,2003-02-28,IMF MFS,False,lag rule +2m
+THB,BSURV_NEG,Business gloom,MBCSCORE_SA,mbc,,,,not available
+THB,BSURV_NEG,Business gloom,SBCSCORE_SA,sbc,,,,not available
+THB,BSURV_NEG,Business gloom,CBCSCORE_SA,cbc,,,,not available
+THB,BSURV_CHG,Business sentiment changes,MBCSCORE_SA_D3M3ML3,mbc,,,,not available
+THB,BSURV_CHG,Business sentiment changes,SBCSCORE_SA_D3M3ML3,sbc,,,,not available
+THB,BSURV_CHG,Business sentiment changes,CBCSCORE_SA_D3M3ML3,cbc,,,,not available
+TWD,XSPEND_NEG,Domestic spending shortfall,IMPORTS_SA_P1M1ML12_3MMA,imports,2007-03-31,IMF ITG,False,lag rule +2m; USD values
+TWD,XSPEND_NEG,Domestic spending shortfall,NRSALES_SA_P1M1ML12_3MMA,nrsales,,,,not available
+TWD,XSPEND_NEG,Domestic spending shortfall,RRSALES_SA_P1M1ML12_3MMA,rrsales,,,,not available
+TWD,XSPEND_NEG,Domestic spending shortfall,RPCONS_SA_P1M1ML12_3MMA,rpcons,,,,not available
+TWD,XINFL_NEG,Inflation shortfall ratio,CPIH_SA_P1M1ML12,cpih,,,,not available
+TWD,XINFL_NEG,Inflation shortfall ratio,CPIC_SA_P1M1ML12,cpic,,,,not available
+TWD,XINFL_NEG,Inflation shortfall ratio,INFTEFF_NSA,inftarget,1990-01-31,"hard-coded (no official target, use 2%)",True,
+TWD,LIQ,Liquidity growth,INTLIQGDP_NSA_D1M1ML3,liq,,,,not available
+TWD,RIR_NEG,Real rate shortfall,RIR_NSA,rir,,,,not available
+TWD,RIR_NEG,Real rate shortfall,RGDP_SA_P1Q1QL4_20QMM,gdp,,,,not available
+TWD,RIR_NEG,Real rate shortfall,WFORCE_NSA_P1Y1YL1_5YMM,wforce,,,,not available
+TWD,XBAL,External balances,CABGDPRATIO_NSA_12MMA,ca,,,,not available
+TWD,XBAL,External balances,MTBGDPRATIO_NSA_12MMA,tb,2006-03-31,IMF ITG,False,lag rule +2m; USD trade balance / WB USD GDP
+TWD,XBAL,External balances,BXBGDPRATIOE_NSA_12MMA,bxb,,,,not available
+TWD,XBAL_CHG,External balance changes,CABGDPRATIO_SA_3MMA_D1M1ML3,ca,,,,not available
+TWD,XBAL_CHG,External balance changes,MTBGDPRATIO_SA_3MMA_D1M1ML3,tb,2006-03-31,IMF ITG,False,lag rule +2m; USD trade balance / WB USD GDP
+TWD,XLAB,Labor market slackening,EMPL_NSA_P1M1ML12_3MMA,empl,,,,not available
+TWD,XLAB,Labor market slackening,UNEMPLRATE_NSA_3MMA_D1M1ML12,unempl,,,,not available
+TWD,EFFX_NEG,Effective FX depreciation,REER_NSA_P1M1ML12,reer,1995-02-28,BIS broad EER,False,lag rule +1m; CPI-deflated; small revisions
+TWD,EFFX_NEG,Effective FX depreciation,NEEROADJ_NSA_P1M1ML12,neer,1995-02-28,BIS broad EER,True,nominal EER from market FX (daily BIS series exists)
+TWD,TOT,Terms-of-trade improvement,CTOT_NSA_P1M1ML12,ctot,,,,not available
+TWD,XMONEY,Excess money growth,MNARROW_SJA_P1M1ML12,m1,,,,not available
+TWD,XMONEY,Excess money growth,MBROAD_SJA_P1M1ML12,mbroad,,,,not available
+TWD,BSURV_NEG,Business gloom,MBCSCORE_SA,mbc,,,,not available
+TWD,BSURV_NEG,Business gloom,SBCSCORE_SA,sbc,,,,not available
+TWD,BSURV_NEG,Business gloom,CBCSCORE_SA,cbc,,,,not available
+TWD,BSURV_CHG,Business sentiment changes,MBCSCORE_SA_D3M3ML3,mbc,,,,not available
+TWD,BSURV_CHG,Business sentiment changes,SBCSCORE_SA_D3M3ML3,sbc,,,,not available
+TWD,BSURV_CHG,Business sentiment changes,CBCSCORE_SA_D3M3ML3,cbc,,,,not available
+BRL,XSPEND_NEG,Domestic spending shortfall,IMPORTS_SA_P1M1ML12_3MMA,imports,2001-01-31,OECD STES revisions,True,OECD vintages M
+BRL,XSPEND_NEG,Domestic spending shortfall,NRSALES_SA_P1M1ML12_3MMA,nrsales,2001-11-30,OECD STES revisions,True,OECD vintages M; derived: real retail volume + CPI inflation
+BRL,XSPEND_NEG,Domestic spending shortfall,RRSALES_SA_P1M1ML12_3MMA,rrsales,2001-11-30,OECD STES revisions,True,OECD vintages M
+BRL,XSPEND_NEG,Domestic spending shortfall,RPCONS_SA_P1M1ML12_3MMA,rpcons,2004-09-30,OECD STES revisions,True,OECD vintages Q
+BRL,XINFL_NEG,Inflation shortfall ratio,CPIH_SA_P1M1ML12,cpih,2001-01-31,OECD STES revisions,True,OECD vintages M
+BRL,XINFL_NEG,Inflation shortfall ratio,CPIC_SA_P1M1ML12,cpic,,,,not available
+BRL,XINFL_NEG,Inflation shortfall ratio,INFTEFF_NSA,inftarget,1990-01-31,hard-coded official targets,True,known ex ante; documented sources
+BRL,LIQ,Liquidity growth,INTLIQGDP_NSA_D1M1ML3,liq,1994-09-30,BIS CB total assets,False,lag rule +2m; proxy for intervention liquidity: d(CB assets)/GDP
+BRL,RIR_NEG,Real rate shortfall,RIR_NSA,rir,1986-07-31,BIS policy rate,True,policy rates are known on the day; minus inflation expectation proxy
+BRL,RIR_NEG,Real rate shortfall,RGDP_SA_P1Q1QL4_20QMM,gdp,2004-09-30,OECD STES revisions,True,OECD vintages Q
+BRL,RIR_NEG,Real rate shortfall,WFORCE_NSA_P1Y1YL1_5YMM,wforce,1991-09-30,World Bank labour force (annual),False,lag rule +9m
+BRL,XBAL,External balances,CABGDPRATIO_NSA_12MMA,ca,2001-01-31,OECD STES revisions,True,OECD vintages Q; / nominal GDP vintages
+BRL,XBAL,External balances,MTBGDPRATIO_NSA_12MMA,tb,2001-01-31,OECD STES revisions,True,"OECD vintages M; exports - imports, / nominal GDP"
+BRL,XBAL,External balances,BXBGDPRATIOE_NSA_12MMA,bxb,1975-07-31,IMF BOP (CA + net FDI inflows),False,lag rule +4m; / USD GDP
+BRL,XBAL_CHG,External balance changes,CABGDPRATIO_SA_3MMA_D1M1ML3,ca,2001-01-31,OECD STES revisions,True,OECD vintages Q; / nominal GDP vintages
+BRL,XBAL_CHG,External balance changes,MTBGDPRATIO_SA_3MMA_D1M1ML3,tb,2001-01-31,OECD STES revisions,True,"OECD vintages M; exports - imports, / nominal GDP"
+BRL,XLAB,Labor market slackening,EMPL_NSA_P1M1ML12_3MMA,empl,,,,not available
+BRL,XLAB,Labor market slackening,UNEMPLRATE_NSA_3MMA_D1M1ML12,unempl,2001-03-31,OECD STES revisions,True,OECD vintages M; vintages frozen after 2012-03 -> splice latest data (pit=False after)
+BRL,EFFX_NEG,Effective FX depreciation,REER_NSA_P1M1ML12,reer,1995-02-28,BIS broad EER,False,lag rule +1m; CPI-deflated; small revisions
+BRL,EFFX_NEG,Effective FX depreciation,NEEROADJ_NSA_P1M1ML12,neer,1995-02-28,BIS broad EER,True,nominal EER from market FX (daily BIS series exists)
+BRL,TOT,Terms-of-trade improvement,CTOT_NSA_P1M1ML12,ctot,1981-03-31,IMF CTOT,False,lag rule +2m; IMF publishes with ~4-5m lag; can be rebuilt from commodity prices
+BRL,XMONEY,Excess money growth,MNARROW_SJA_P1M1ML12,m1,1995-09-30,OECD monetary aggregates,False,lag rule +2m
+BRL,XMONEY,Excess money growth,MBROAD_SJA_P1M1ML12,mbroad,2001-01-31,OECD STES revisions,True,OECD vintages M; vintages frozen after 2018-12 -> splice latest data (pit=False after)
+BRL,BSURV_NEG,Business gloom,MBCSCORE_SA,mbc,1995-06-30,OECD BCI (CLI dataset),False,lag rule +2m; amplitude-adjusted manufacturing confidence
+BRL,BSURV_NEG,Business gloom,SBCSCORE_SA,sbc,2008-08-31,OECD BTS,False,lag rule +2m; services confidence
+BRL,BSURV_NEG,Business gloom,CBCSCORE_SA,cbc,2010-09-30,OECD BTS,False,lag rule +2m; construction confidence
+BRL,BSURV_CHG,Business sentiment changes,MBCSCORE_SA_D3M3ML3,mbc,1995-06-30,OECD BCI (CLI dataset),False,lag rule +2m; amplitude-adjusted manufacturing confidence
+BRL,BSURV_CHG,Business sentiment changes,SBCSCORE_SA_D3M3ML3,sbc,2008-08-31,OECD BTS,False,lag rule +2m; services confidence
+BRL,BSURV_CHG,Business sentiment changes,CBCSCORE_SA_D3M3ML3,cbc,2010-09-30,OECD BTS,False,lag rule +2m; construction confidence
+TRY,XSPEND_NEG,Domestic spending shortfall,IMPORTS_SA_P1M1ML12_3MMA,imports,1999-02-28,OECD STES revisions,True,OECD vintages M
+TRY,XSPEND_NEG,Domestic spending shortfall,NRSALES_SA_P1M1ML12_3MMA,nrsales,,,,not available
+TRY,XSPEND_NEG,Domestic spending shortfall,RRSALES_SA_P1M1ML12_3MMA,rrsales,,,,not available
+TRY,XSPEND_NEG,Domestic spending shortfall,RPCONS_SA_P1M1ML12_3MMA,rpcons,1999-02-28,OECD STES revisions,True,OECD vintages Q
+TRY,XINFL_NEG,Inflation shortfall ratio,CPIH_SA_P1M1ML12,cpih,1999-02-28,OECD STES revisions,True,OECD vintages M
+TRY,XINFL_NEG,Inflation shortfall ratio,CPIC_SA_P1M1ML12,cpic,1995-03-31,OECD prices (latest),False,lag rule +2m; CPI ex food & energy
+TRY,XINFL_NEG,Inflation shortfall ratio,INFTEFF_NSA,inftarget,1990-01-31,hard-coded official targets,True,known ex ante; documented sources
+TRY,LIQ,Liquidity growth,INTLIQGDP_NSA_D1M1ML3,liq,1986-03-31,BIS CB total assets,False,lag rule +2m; proxy for intervention liquidity: d(CB assets)/GDP
+TRY,RIR_NEG,Real rate shortfall,RIR_NSA,rir,2002-03-31,BIS policy rate,True,policy rates are known on the day; minus inflation expectation proxy
+TRY,RIR_NEG,Real rate shortfall,RGDP_SA_P1Q1QL4_20QMM,gdp,1999-02-28,OECD STES revisions,True,OECD vintages Q
+TRY,RIR_NEG,Real rate shortfall,WFORCE_NSA_P1Y1YL1_5YMM,wforce,1991-09-30,World Bank labour force (annual),False,lag rule +9m
+TRY,XBAL,External balances,CABGDPRATIO_NSA_12MMA,ca,1999-02-28,OECD STES revisions,True,OECD vintages Q; / nominal GDP vintages
+TRY,XBAL,External balances,MTBGDPRATIO_NSA_12MMA,tb,1999-02-28,OECD STES revisions,True,"OECD vintages M; exports - imports, / nominal GDP"
+TRY,XBAL,External balances,BXBGDPRATIOE_NSA_12MMA,bxb,1984-07-31,IMF BOP (CA + net FDI inflows),False,lag rule +4m; / USD GDP
+TRY,XBAL_CHG,External balance changes,CABGDPRATIO_SA_3MMA_D1M1ML3,ca,1999-02-28,OECD STES revisions,True,OECD vintages Q; / nominal GDP vintages
+TRY,XBAL_CHG,External balance changes,MTBGDPRATIO_SA_3MMA_D1M1ML3,tb,1999-02-28,OECD STES revisions,True,"OECD vintages M; exports - imports, / nominal GDP"
+TRY,XLAB,Labor market slackening,EMPL_NSA_P1M1ML12_3MMA,empl,2023-11-30,OECD STES revisions,True,OECD vintages Q
+TRY,XLAB,Labor market slackening,UNEMPLRATE_NSA_3MMA_D1M1ML12,unempl,2006-04-30,OECD STES revisions,True,OECD vintages M
+TRY,EFFX_NEG,Effective FX depreciation,REER_NSA_P1M1ML12,reer,1995-02-28,BIS broad EER,False,lag rule +1m; CPI-deflated; small revisions
+TRY,EFFX_NEG,Effective FX depreciation,NEEROADJ_NSA_P1M1ML12,neer,1995-02-28,BIS broad EER,True,nominal EER from market FX (daily BIS series exists)
+TRY,TOT,Terms-of-trade improvement,CTOT_NSA_P1M1ML12,ctot,1981-03-31,IMF CTOT,False,lag rule +2m; IMF publishes with ~4-5m lag; can be rebuilt from commodity prices
+TRY,XMONEY,Excess money growth,MNARROW_SJA_P1M1ML12,m1,1961-02-28,OECD monetary aggregates,False,lag rule +2m
+TRY,XMONEY,Excess money growth,MBROAD_SJA_P1M1ML12,mbroad,1999-02-28,OECD STES revisions,True,OECD vintages M; vintages frozen after 2018-12 -> splice latest data (pit=False after)
+TRY,BSURV_NEG,Business gloom,MBCSCORE_SA,mbc,1991-03-31,OECD BCI (CLI dataset),False,lag rule +2m; amplitude-adjusted manufacturing confidence
+TRY,BSURV_NEG,Business gloom,SBCSCORE_SA,sbc,2011-03-31,OECD BTS,False,lag rule +2m; services confidence
+TRY,BSURV_NEG,Business gloom,CBCSCORE_SA,cbc,2011-03-31,OECD BTS,False,lag rule +2m; construction confidence
+TRY,BSURV_CHG,Business sentiment changes,MBCSCORE_SA_D3M3ML3,mbc,1991-03-31,OECD BCI (CLI dataset),False,lag rule +2m; amplitude-adjusted manufacturing confidence
+TRY,BSURV_CHG,Business sentiment changes,SBCSCORE_SA_D3M3ML3,sbc,2011-03-31,OECD BTS,False,lag rule +2m; services confidence
+TRY,BSURV_CHG,Business sentiment changes,CBCSCORE_SA_D3M3ML3,cbc,2011-03-31,OECD BTS,False,lag rule +2m; construction confidence
+ZAR,XSPEND_NEG,Domestic spending shortfall,IMPORTS_SA_P1M1ML12_3MMA,imports,2002-06-30,OECD STES revisions,True,OECD vintages M
+ZAR,XSPEND_NEG,Domestic spending shortfall,NRSALES_SA_P1M1ML12_3MMA,nrsales,2002-06-30,OECD STES revisions,True,OECD vintages M; derived: real retail volume + CPI inflation
+ZAR,XSPEND_NEG,Domestic spending shortfall,RRSALES_SA_P1M1ML12_3MMA,rrsales,2002-06-30,OECD STES revisions,True,OECD vintages M
+ZAR,XSPEND_NEG,Domestic spending shortfall,RPCONS_SA_P1M1ML12_3MMA,rpcons,2002-06-30,OECD STES revisions,True,OECD vintages Q
+ZAR,XINFL_NEG,Inflation shortfall ratio,CPIH_SA_P1M1ML12,cpih,2002-06-30,OECD STES revisions,True,OECD vintages M; vintages frozen after 2025-01 -> splice latest data (pit=False after)
+ZAR,XINFL_NEG,Inflation shortfall ratio,CPIC_SA_P1M1ML12,cpic,2003-03-31,OECD prices (latest),False,lag rule +2m; CPI ex food & energy
+ZAR,XINFL_NEG,Inflation shortfall ratio,INFTEFF_NSA,inftarget,1990-01-31,hard-coded official targets,True,known ex ante; documented sources
+ZAR,LIQ,Liquidity growth,INTLIQGDP_NSA_D1M1ML3,liq,1964-03-31,BIS CB total assets,False,lag rule +2m; proxy for intervention liquidity: d(CB assets)/GDP
+ZAR,RIR_NEG,Real rate shortfall,RIR_NSA,rir,1981-01-31,BIS policy rate,True,policy rates are known on the day; minus inflation expectation proxy
+ZAR,RIR_NEG,Real rate shortfall,RGDP_SA_P1Q1QL4_20QMM,gdp,2002-06-30,OECD STES revisions,True,OECD vintages Q
+ZAR,RIR_NEG,Real rate shortfall,WFORCE_NSA_P1Y1YL1_5YMM,wforce,1991-09-30,World Bank labour force (annual),False,lag rule +9m
+ZAR,XBAL,External balances,CABGDPRATIO_NSA_12MMA,ca,2002-06-30,OECD STES revisions,True,OECD vintages Q; / nominal GDP vintages
+ZAR,XBAL,External balances,MTBGDPRATIO_NSA_12MMA,tb,2002-06-30,OECD STES revisions,True,"OECD vintages M; exports - imports, / nominal GDP"
+ZAR,XBAL,External balances,BXBGDPRATIOE_NSA_12MMA,bxb,1960-07-31,IMF BOP (CA + net FDI inflows),False,lag rule +4m; / USD GDP
+ZAR,XBAL_CHG,External balance changes,CABGDPRATIO_SA_3MMA_D1M1ML3,ca,2002-06-30,OECD STES revisions,True,OECD vintages Q; / nominal GDP vintages
+ZAR,XBAL_CHG,External balance changes,MTBGDPRATIO_SA_3MMA_D1M1ML3,tb,2002-06-30,OECD STES revisions,True,"OECD vintages M; exports - imports, / nominal GDP"
+ZAR,XLAB,Labor market slackening,EMPL_NSA_P1M1ML12_3MMA,empl,,,,not available
+ZAR,XLAB,Labor market slackening,UNEMPLRATE_NSA_3MMA_D1M1ML12,unempl,,,,not available
+ZAR,EFFX_NEG,Effective FX depreciation,REER_NSA_P1M1ML12,reer,1995-02-28,BIS broad EER,False,lag rule +1m; CPI-deflated; small revisions
+ZAR,EFFX_NEG,Effective FX depreciation,NEEROADJ_NSA_P1M1ML12,neer,1995-02-28,BIS broad EER,True,nominal EER from market FX (daily BIS series exists)
+ZAR,TOT,Terms-of-trade improvement,CTOT_NSA_P1M1ML12,ctot,1981-03-31,IMF CTOT,False,lag rule +2m; IMF publishes with ~4-5m lag; can be rebuilt from commodity prices
+ZAR,XMONEY,Excess money growth,MNARROW_SJA_P1M1ML12,m1,1966-05-31,OECD monetary aggregates,False,lag rule +2m
+ZAR,XMONEY,Excess money growth,MBROAD_SJA_P1M1ML12,mbroad,2002-06-30,OECD STES revisions,True,OECD vintages M
+ZAR,BSURV_NEG,Business gloom,MBCSCORE_SA,mbc,1974-08-31,OECD BCI (CLI dataset),False,lag rule +2m; amplitude-adjusted manufacturing confidence
+ZAR,BSURV_NEG,Business gloom,SBCSCORE_SA,sbc,,,,not available
+ZAR,BSURV_NEG,Business gloom,CBCSCORE_SA,cbc,,,,not available
+ZAR,BSURV_CHG,Business sentiment changes,MBCSCORE_SA_D3M3ML3,mbc,1974-08-31,OECD BCI (CLI dataset),False,lag rule +2m; amplitude-adjusted manufacturing confidence
+ZAR,BSURV_CHG,Business sentiment changes,SBCSCORE_SA_D3M3ML3,sbc,,,,not available
+ZAR,BSURV_CHG,Business sentiment changes,CBCSCORE_SA_D3M3ML3,cbc,,,,not available
+MXN,XSPEND_NEG,Domestic spending shortfall,IMPORTS_SA_P1M1ML12_3MMA,imports,1999-02-28,OECD STES revisions,True,OECD vintages M
+MXN,XSPEND_NEG,Domestic spending shortfall,NRSALES_SA_P1M1ML12_3MMA,nrsales,1999-02-28,OECD STES revisions,True,OECD vintages M; derived: real retail volume + CPI inflation
+MXN,XSPEND_NEG,Domestic spending shortfall,RRSALES_SA_P1M1ML12_3MMA,rrsales,1999-02-28,OECD STES revisions,True,OECD vintages M
+MXN,XSPEND_NEG,Domestic spending shortfall,RPCONS_SA_P1M1ML12_3MMA,rpcons,1999-02-28,OECD STES revisions,True,OECD vintages Q
+MXN,XINFL_NEG,Inflation shortfall ratio,CPIH_SA_P1M1ML12,cpih,1999-02-28,OECD STES revisions,True,OECD vintages M; vintages frozen after 2024-07 -> splice latest data (pit=False after)
+MXN,XINFL_NEG,Inflation shortfall ratio,CPIC_SA_P1M1ML12,cpic,1981-03-31,OECD prices (latest),False,lag rule +2m; CPI ex food & energy
+MXN,XINFL_NEG,Inflation shortfall ratio,INFTEFF_NSA,inftarget,1990-01-31,hard-coded official targets,True,known ex ante; documented sources
+MXN,LIQ,Liquidity growth,INTLIQGDP_NSA_D1M1ML3,liq,1977-03-31,BIS CB total assets,False,lag rule +2m; proxy for intervention liquidity: d(CB assets)/GDP
+MXN,RIR_NEG,Real rate shortfall,RIR_NSA,rir,1998-12-31,BIS policy rate,True,policy rates are known on the day; minus inflation expectation proxy
+MXN,RIR_NEG,Real rate shortfall,RGDP_SA_P1Q1QL4_20QMM,gdp,1999-02-28,OECD STES revisions,True,OECD vintages Q
+MXN,RIR_NEG,Real rate shortfall,WFORCE_NSA_P1Y1YL1_5YMM,wforce,1991-09-30,World Bank labour force (annual),False,lag rule +9m
+MXN,XBAL,External balances,CABGDPRATIO_NSA_12MMA,ca,1999-02-28,OECD STES revisions,True,OECD vintages Q; / nominal GDP vintages
+MXN,XBAL,External balances,MTBGDPRATIO_NSA_12MMA,tb,1999-02-28,OECD STES revisions,True,"OECD vintages M; exports - imports, / nominal GDP"
+MXN,XBAL,External balances,BXBGDPRATIOE_NSA_12MMA,bxb,1979-07-31,IMF BOP (CA + net FDI inflows),False,lag rule +4m; / USD GDP
+MXN,XBAL_CHG,External balance changes,CABGDPRATIO_SA_3MMA_D1M1ML3,ca,1999-02-28,OECD STES revisions,True,OECD vintages Q; / nominal GDP vintages
+MXN,XBAL_CHG,External balance changes,MTBGDPRATIO_SA_3MMA_D1M1ML3,tb,1999-02-28,OECD STES revisions,True,"OECD vintages M; exports - imports, / nominal GDP"
+MXN,XLAB,Labor market slackening,EMPL_NSA_P1M1ML12_3MMA,empl,2023-11-30,OECD STES revisions,True,OECD vintages Q
+MXN,XLAB,Labor market slackening,UNEMPLRATE_NSA_3MMA_D1M1ML12,unempl,1999-02-28,OECD STES revisions,True,OECD vintages M
+MXN,EFFX_NEG,Effective FX depreciation,REER_NSA_P1M1ML12,reer,1995-02-28,BIS broad EER,False,lag rule +1m; CPI-deflated; small revisions
+MXN,EFFX_NEG,Effective FX depreciation,NEEROADJ_NSA_P1M1ML12,neer,1995-02-28,BIS broad EER,True,nominal EER from market FX (daily BIS series exists)
+MXN,TOT,Terms-of-trade improvement,CTOT_NSA_P1M1ML12,ctot,1981-03-31,IMF CTOT,False,lag rule +2m; IMF publishes with ~4-5m lag; can be rebuilt from commodity prices
+MXN,XMONEY,Excess money growth,MNARROW_SJA_P1M1ML12,m1,1987-02-28,OECD monetary aggregates,False,lag rule +2m
+MXN,XMONEY,Excess money growth,MBROAD_SJA_P1M1ML12,mbroad,1999-02-28,OECD STES revisions,True,OECD vintages M; vintages frozen after 2018-12 -> splice latest data (pit=False after)
+MXN,BSURV_NEG,Business gloom,MBCSCORE_SA,mbc,1998-03-31,OECD BCI (CLI dataset),False,lag rule +2m; amplitude-adjusted manufacturing confidence
+MXN,BSURV_NEG,Business gloom,SBCSCORE_SA,sbc,,,,not available
+MXN,BSURV_NEG,Business gloom,CBCSCORE_SA,cbc,,,,not available
+MXN,BSURV_CHG,Business sentiment changes,MBCSCORE_SA_D3M3ML3,mbc,1998-03-31,OECD BCI (CLI dataset),False,lag rule +2m; amplitude-adjusted manufacturing confidence
+MXN,BSURV_CHG,Business sentiment changes,SBCSCORE_SA_D3M3ML3,sbc,,,,not available
+MXN,BSURV_CHG,Business sentiment changes,CBCSCORE_SA_D3M3ML3,cbc,,,,not available
+PLN,XSPEND_NEG,Domestic spending shortfall,IMPORTS_SA_P1M1ML12_3MMA,imports,1999-02-28,OECD STES revisions,True,OECD vintages M
+PLN,XSPEND_NEG,Domestic spending shortfall,NRSALES_SA_P1M1ML12_3MMA,nrsales,1999-07-31,OECD STES revisions,True,OECD vintages M; derived: real retail volume + CPI inflation
+PLN,XSPEND_NEG,Domestic spending shortfall,RRSALES_SA_P1M1ML12_3MMA,rrsales,1999-07-31,OECD STES revisions,True,OECD vintages M
+PLN,XSPEND_NEG,Domestic spending shortfall,RPCONS_SA_P1M1ML12_3MMA,rpcons,2003-04-30,OECD STES revisions,True,OECD vintages Q
+PLN,XINFL_NEG,Inflation shortfall ratio,CPIH_SA_P1M1ML12,cpih,1999-02-28,OECD STES revisions,True,OECD vintages M
+PLN,XINFL_NEG,Inflation shortfall ratio,CPIC_SA_P1M1ML12,cpic,1996-03-31,OECD prices (latest),False,lag rule +2m; CPI ex food & energy
+PLN,XINFL_NEG,Inflation shortfall ratio,INFTEFF_NSA,inftarget,1990-01-31,hard-coded official targets,True,known ex ante; documented sources
+PLN,LIQ,Liquidity growth,INTLIQGDP_NSA_D1M1ML3,liq,1997-02-28,BIS CB total assets,False,lag rule +2m; proxy for intervention liquidity: d(CB assets)/GDP
+PLN,RIR_NEG,Real rate shortfall,RIR_NSA,rir,1993-02-28,BIS policy rate,True,policy rates are known on the day; minus inflation expectation proxy
+PLN,RIR_NEG,Real rate shortfall,RGDP_SA_P1Q1QL4_20QMM,gdp,2002-09-30,OECD STES revisions,True,OECD vintages Q
+PLN,RIR_NEG,Real rate shortfall,WFORCE_NSA_P1Y1YL1_5YMM,wforce,1991-09-30,World Bank labour force (annual),False,lag rule +9m
+PLN,XBAL,External balances,CABGDPRATIO_NSA_12MMA,ca,1999-02-28,OECD STES revisions,True,OECD vintages Q; / nominal GDP vintages
+PLN,XBAL,External balances,MTBGDPRATIO_NSA_12MMA,tb,1999-02-28,OECD STES revisions,True,"OECD vintages M; exports - imports, / nominal GDP"
+PLN,XBAL,External balances,BXBGDPRATIOE_NSA_12MMA,bxb,2000-07-31,IMF BOP (CA + net FDI inflows),False,lag rule +4m; / USD GDP
+PLN,XBAL_CHG,External balance changes,CABGDPRATIO_SA_3MMA_D1M1ML3,ca,1999-02-28,OECD STES revisions,True,OECD vintages Q; / nominal GDP vintages
+PLN,XBAL_CHG,External balance changes,MTBGDPRATIO_SA_3MMA_D1M1ML3,tb,1999-02-28,OECD STES revisions,True,"OECD vintages M; exports - imports, / nominal GDP"
+PLN,XLAB,Labor market slackening,EMPL_NSA_P1M1ML12_3MMA,empl,1999-07-31,OECD STES revisions,True,OECD vintages Q
+PLN,XLAB,Labor market slackening,UNEMPLRATE_NSA_3MMA_D1M1ML12,unempl,1999-05-31,OECD STES revisions,True,OECD vintages Q
+PLN,EFFX_NEG,Effective FX depreciation,REER_NSA_P1M1ML12,reer,1995-02-28,BIS broad EER,False,lag rule +1m; CPI-deflated; small revisions
+PLN,EFFX_NEG,Effective FX depreciation,NEEROADJ_NSA_P1M1ML12,neer,1995-02-28,BIS broad EER,True,nominal EER from market FX (daily BIS series exists)
+PLN,TOT,Terms-of-trade improvement,CTOT_NSA_P1M1ML12,ctot,1981-03-31,IMF CTOT,False,lag rule +2m; IMF publishes with ~4-5m lag; can be rebuilt from commodity prices
+PLN,XMONEY,Excess money growth,MNARROW_SJA_P1M1ML12,m1,1991-03-31,OECD monetary aggregates,False,lag rule +2m
+PLN,XMONEY,Excess money growth,MBROAD_SJA_P1M1ML12,mbroad,1999-02-28,OECD STES revisions,True,OECD vintages M; vintages frozen after 2018-12 -> splice latest data (pit=False after)
+PLN,BSURV_NEG,Business gloom,MBCSCORE_SA,mbc,1997-09-30,OECD BCI (CLI dataset),False,lag rule +2m; amplitude-adjusted manufacturing confidence
+PLN,BSURV_NEG,Business gloom,SBCSCORE_SA,sbc,2003-03-31,OECD BTS,False,lag rule +2m; services confidence
+PLN,BSURV_NEG,Business gloom,CBCSCORE_SA,cbc,1998-03-31,OECD BTS,False,lag rule +2m; construction confidence
+PLN,BSURV_CHG,Business sentiment changes,MBCSCORE_SA_D3M3ML3,mbc,1997-09-30,OECD BCI (CLI dataset),False,lag rule +2m; amplitude-adjusted manufacturing confidence
+PLN,BSURV_CHG,Business sentiment changes,SBCSCORE_SA_D3M3ML3,sbc,2003-03-31,OECD BTS,False,lag rule +2m; services confidence
+PLN,BSURV_CHG,Business sentiment changes,CBCSCORE_SA_D3M3ML3,cbc,1998-03-31,OECD BTS,False,lag rule +2m; construction confidence

@@ -1,0 +1,3 @@
+[pit] PooledRidge: 97,771 rows, 2004-01-30 to 2026-12-31, 17 cids (1.2 min)
+[pit] HierarchicalRidge: 97,771 rows, 2004-01-30 to 2026-12-31, 17 cids (10.2 min)
+[pit] GB: 97,771 rows, 2004-01-30 to 2026-12-31, 17 cids (11.6 min)
