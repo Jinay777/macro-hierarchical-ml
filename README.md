@@ -1,7 +1,7 @@
 # Hierarchical ML for macro equity signals: free-data replication
 
 Replication of Macrosynergy's notebook *Hierarchical machine learning for global macro strategies* using only free
-data. (The original is Macrosynergy's publication and is not included in this repository.) The model predicts
+data. The model predicts
 next-month equity index returns across countries from macro factor scores, compares 5 models (pooled, country-by-country and hierarchical ridge; hierarchical random forest;
 hierarchical LightGBM), and backtests a long-short strategy.
 
@@ -83,7 +83,6 @@ that no past score or signal changes.
 ## Layout
 
 ```
-reference/        original notebook PDF (local only, not in the repository)
 data/raw/         cached downloads (gitignored)
 data/processed/   quantamental parquet files; audit/ holds the Phase-0 matrices
 src/data/         loaders (oecd, bis, imf, worldbank, eurostat, equity), cache, audit, pit engine, transforms, pipeline
@@ -96,5 +95,5 @@ tests/            look-ahead tests
 
 ## Licence
 
-MIT (see [LICENSE](LICENSE)). The licence covers this repository's code and write-ups, not Macrosynergy's original
-notebook or the third-party data the code downloads, which remain under their providers' terms.
+MIT (see [LICENSE](LICENSE)). The licence covers this repository's code and write-ups, not the third-party data the code
+downloads, which remains under its providers' terms.
