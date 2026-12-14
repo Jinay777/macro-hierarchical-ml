@@ -93,3 +93,8 @@ src/evaluation/   backtests, bootstrap and panel tests; Phase 5–7 extensions, 
 notebooks/        00_data_audit, 01_pipeline, 02_factors, 03_models, 04_results, 05_improvements, 06_adaptation_oil, 07_risk_sizing (each + build script)
 tests/            look-ahead tests
 ```
+
+## Licence
+
+MIT (see [LICENSE](LICENSE)). The licence covers this repository's code and write-ups, not Macrosynergy's original
+notebook or the third-party data the code downloads, which remain under their providers' terms.
