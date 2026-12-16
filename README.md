@@ -1,9 +1,8 @@
-# Hierarchical ML for macro equity signals: free-data replication
+# Hierarchical ML for macro equity signals
 
-Replication of Macrosynergy's notebook *Hierarchical machine learning for global macro strategies* using only free
-data. The model predicts next-month equity index returns across countries from macro factor scores, compares 5
-models (pooled, country-by-country and hierarchical ridge; hierarchical random forest; hierarchical LightGBM), and
-backtests a long-short strategy.
+A global macro equity strategy built entirely on free data. The model predicts next-month equity index returns
+across countries from macro factor scores, compares 5 models (pooled, country-by-country and hierarchical ridge;
+hierarchical random forest; hierarchical LightGBM), and backtests a long-short strategy.
 
 ## Status
 
@@ -18,12 +17,11 @@ backtests a long-short strategy.
 | 6 – Faster adaptation, oil factor | done | [PHASE6_ADAPTATION_OIL.md](PHASE6_ADAPTATION_OIL.md), [notebooks/06_adaptation_oil.ipynb](notebooks/06_adaptation_oil.ipynb) |
 | 7 – Risk-based position sizing | done, awaiting review | [PHASE7_RISK_SIZING.md](PHASE7_RISK_SIZING.md), [notebooks/07_risk_sizing.ipynb](notebooks/07_risk_sizing.ipynb) |
 
-All deviations from the original are logged in [DIFFERENCES.md](DIFFERENCES.md).
+Design decisions are logged in [DIFFERENCES.md](DIFFERENCES.md).
 
-**Result.** The original's finding replicates with free data. Hierarchical ridge and hierarchical LightGBM signals
-give monthly Sharpe ratios of 0.84 and 0.80 from 2005 (original 0.78 and 0.79 from 2004; long-only 0.65 vs 0.64),
-with low correlation to US equities. Their cross-country (relative-value) skill is statistically significant; their
-advantage over long-only is not. See [PHASE4_RESULTS.md](PHASE4_RESULTS.md).
+**Result.** Hierarchical ridge and hierarchical LightGBM signals give monthly Sharpe ratios of 0.84 and 0.80 from
+2005 (long-only 0.65), with low correlation to US equities. Their cross-country (relative-value) skill is
+statistically significant; their advantage over long-only is not. See [PHASE4_RESULTS.md](PHASE4_RESULTS.md).
 Used as a tilt on a long-only portfolio, the signals beat long-only in 98% of bootstrap resamples (Sharpe 0.69 vs
 0.65, +0.4% a year at 10% vol); model averaging and price factors did not help. See
 [PHASE5_IMPROVEMENTS.md](PHASE5_IMPROVEMENTS.md).
